@@ -8,7 +8,7 @@
 A premium, AI-driven healthcare and wellness platform designed for a seamless, intelligent shopping experience. Integrated with advanced LLMs and voice capabilities, it's more than just a store—it's your personal health companion.
 
 ## 🌟 Key Features
-- **🤖 AI Health Assistant**: Powered by **Gemini 1.5 Flash** (via OpenRouter) using the **OpenAI Agents SDK** for intelligent product recommendations and health advice.
+- **🤖 AI Health Assistant**: Powered by **Gemini 3 Flash** (via OpenRouter) using the **OpenAI Agents SDK** for intelligent product recommendations and health advice.
 - **🎙️ Voice-First Experience**: Integrated **Speech-to-Text** and **Text-to-Speech** for hands-free interaction with the AI assistant.
 - **🛒 Smart Shopping Cart**: Robust state management using **Redux Toolkit** for a smooth add-to-cart and checkout flow.
 - **🔍 Intelligent Search**: Advanced product filtering and AI-assisted discovery.
